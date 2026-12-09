@@ -96,14 +96,7 @@
   <a href="https://github.com/thiraphat-ps-dev/commit-city"><img src="https://raw.githubusercontent.com/thiraphat-ps-dev/thiraphat-ps-dev/output/city.svg" alt="My year on GitHub as a pixel city at night, made with commit-city" width="100%"/></a>
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details"/>
-</p>
-<p align="center">
-  <img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats"/>
-  <img width="49%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most commit language"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=thiraphat-ps-dev&hide_border=true&theme=github-dark-blue" alt="GitHub streak"/>
+  <a href="https://github.com/thiraphat-ps-dev/commit-city#the-stats-district"><img src="https://raw.githubusercontent.com/thiraphat-ps-dev/thiraphat-ps-dev/output/district.svg" alt="My GitHub stats as one more street of the city: totals on a billboard, languages as a tower, a window for every day of the streak" width="100%"/></a>
 </p>
 
 ---

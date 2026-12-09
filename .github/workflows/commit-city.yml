@@ -13,10 +13,11 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: dist/city.svg
+          stats_outputs: dist/district.svg
       - name: Put it on the output branch
         run: |
           cd dist
           git init -q -b output
-          git add city.svg
+          git add city.svg district.svg
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Build the city'
           git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output
