@@ -1,0 +1,31 @@
+name: Pixel profile
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # daily, after commit-city
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ["scripts/pixel/**"]
+
+# All README workflows commit to master; queue them so they never race.
+concurrency:
+  group: profile-readme
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # Redraws the pixel pieces; only the npm versions on the cards change from day to day.
+      - run: node scripts/pixel/build.mjs
+      - name: Commit if anything changed
+        run: |
+          git add assets/pixel
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Redraw the pixel profile'
+          git push -q

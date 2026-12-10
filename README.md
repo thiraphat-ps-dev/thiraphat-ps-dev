@@ -1,23 +1,17 @@
 <p align="center">
-  <a href="https://thiraphat-ps-dev.github.io/"><img src="https://thiraphat-ps-dev.github.io/og.png" alt="Code that lasts. Thiraphat Phutson, Senior Frontend Engineer" width="100%"/></a>
+  <a href="https://thiraphat-ps-dev.github.io/"><img src="assets/pixel/hero.svg" alt="Hi, I'm Thiraphat, Senior Frontend Engineer in Bangkok. React, TypeScript, Next.js; design systems, pixel art and tiny tools." width="100%"/></a>
 </p>
 
-<h1 align="center">Hi, I'm Thiraphat 👋</h1>
+<p align="center">
+  <a href="https://thiraphat-ps-dev.github.io/"><img src="assets/pixel/btn-portfolio.svg" alt="Portfolio" height="30"/></a>
+  <a href="https://medium.com/@thiraphat-ps-dev"><img src="assets/pixel/btn-medium.svg" alt="Medium" height="30"/></a>
+  <a href="https://www.linkedin.com/in/thiraphat-phutson/"><img src="assets/pixel/btn-linkedin.svg" alt="LinkedIn" height="30"/></a>
+  <a href="mailto:thiraphat.ps.dev@gmail.com"><img src="assets/pixel/btn-email.svg" alt="Email me" height="30"/></a>
+</p>
 
 <p align="center">
-  <b>Senior Frontend Engineer</b> · Bangkok<br/>
   I build scalable, accessible interfaces, plus the design systems and teams behind them.<br/>
   On the side I tinker with pixel art, games, trading bots and AI agents.
-</p>
-
-<p align="center">
-  <a href="https://thiraphat-ps-dev.github.io/"><img src="https://img.shields.io/badge/Portfolio-thiraphat--ps--dev.github.io-33296a?style=flat-square&labelColor=121846&logo=githubpages&logoColor=ffd27a" alt="Portfolio"/></a>
-  <a href="https://medium.com/@thiraphat-ps-dev"><img src="https://img.shields.io/badge/Medium-articles-33296a?style=flat-square&labelColor=121846&logo=medium&logoColor=ffd27a" alt="Medium"/></a>
-  <a href="https://www.linkedin.com/in/thiraphat-phutson/"><img src="https://img.shields.io/badge/LinkedIn-thiraphat--phutson-33296a?style=flat-square&labelColor=121846" alt="LinkedIn"/></a>
-  <a href="mailto:thiraphat.ps.dev@gmail.com"><img src="https://img.shields.io/badge/Email-say_hi-33296a?style=flat-square&labelColor=121846&logo=gmail&logoColor=ffd27a" alt="Email"/></a>
-  <br/>
-  <a href="https://www.npmjs.com/package/thira-ui"><img src="https://img.shields.io/npm/v/thira-ui?label=thira-ui&style=flat-square&labelColor=121846&color=33296a&logo=npm&logoColor=ffd27a" alt="thira-ui on npm"/></a>
-  <a href="https://www.npmjs.com/package/thira-sans"><img src="https://img.shields.io/npm/v/thira-sans?label=thira-sans&style=flat-square&labelColor=121846&color=33296a&logo=npm&logoColor=ffd27a" alt="thira-sans on npm"/></a>
 </p>
 
 <p align="center">
@@ -26,19 +20,65 @@
 </p>
 <p align="center"><sub>My year on GitHub, rebuilt every night by <a href="https://github.com/thiraphat-ps-dev/commit-city">commit-city</a>: a building per week, a storey per language, a window per day.</sub></p>
 
-## What I'm building
+<p><img src="assets/pixel/sign-building.svg" alt="What I'm building" width="100%"/></p>
 
-| | Project | What it is |
-|---|---|---|
-| 🎨 | [**thira-ui**](https://github.com/thiraphat-ps-dev/thira-ui)<br/><sub>[demo](https://thiraphat-ps-dev.github.io/thira-ui/) · [npm](https://www.npmjs.com/package/thira-ui)</sub> | Accessible React component library on Base UI primitives, with modern CSS (`@layer`, `oklch()` tokens), an axe-checked Storybook and tag-based npm releases.<br/><sub>React 19 · TypeScript · CSS</sub> |
-| 🌃 | [**commit-city**](https://github.com/thiraphat-ps-dev/commit-city)<br/><sub>[Marketplace](https://github.com/marketplace/actions/commit-city-skyline) · articles: [city](https://medium.com/p/d461b429b7fd), [stats](https://medium.com/p/6e6ba3bf2670)</sub> | GitHub Action that turns a year of contributions into an animated pixel city at night, plus a stats district that replaces the usual stats cards. Self-contained SVGs animated with CSS only. It drew the picture above.<br/><sub>GitHub Actions · SVG · CSS · Node</sub> |
-| 🌧️ | [**Lofi Room**](https://github.com/thiraphat-ps-dev/lofi-room)<br/><sub>[open the room](https://thiraphat-ps-dev.github.io/lofi-room/)</sub> | Pixel-art scenes drawn in code on a canvas, joined on an island map, with real weather and moon phases and a generative lofi radio made with Web Audio. Works offline.<br/><sub>Canvas 2D · Web Audio · JS</sub> |
-| 🔤 | [**Thira Sans**](https://github.com/thiraphat-ps-dev/thira-sans)<br/><sub>[proof](https://thiraphat-ps-dev.github.io/thira-sans/) · [npm](https://www.npmjs.com/package/thira-sans)</sub> | Thai + Latin variable sans-serif (weight 100–700), forked from Anuphan under the OFL and being redesigned. Fonts are built and proofed in CI.<br/><sub>Glyphs · gftools · CI</sub> |
-| 🌐 | [**Portfolio**](https://thiraphat-ps-dev.github.io/)<br/><sub>[source](https://github.com/thiraphat-ps-dev/thiraphat-ps-dev.github.io)</sub> | Product-launch-style scroll storytelling, all CSS scroll-driven animations and no animation JS.<br/><sub>Astro · thira-ui · CSS</sub> |
-| ⌨️ | [**Touch Type**](https://github.com/thiraphat-ps-dev/touch-type)<br/><sub>[start typing](https://thiraphat-ps-dev.github.io/touch-type/)</sub> | Touch-typing lessons in Thai (Kedmanee) and English, with weak-key drills, a timed test and a per-key heatmap.<br/><sub>React · TypeScript · thira-ui</sub> |
-| 📡 | [**Pulseboard**](https://github.com/thiraphat-ps-dev/pulseboard)<br/><sub>[live status](https://pulseboard.thira-web.workers.dev/s/thiraphat-ps-dev)</sub> | Multi-user uptime monitor with Discord/Slack alerts and public status pages, on Cloudflare Workers and D1.<br/><sub>Cloudflare Workers · D1 · Hono · React</sub> |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/thiraphat-ps-dev/thira-ui"><img src="assets/pixel/card-thira-ui.svg" alt="" width="100%"/></a>
+      <br/><sub><a href="https://github.com/thiraphat-ps-dev/thira-ui">repo</a> · <a href="https://thiraphat-ps-dev.github.io/thira-ui/">demo</a> · <a href="https://www.npmjs.com/package/thira-ui">npm</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/thiraphat-ps-dev/commit-city"><img src="assets/pixel/card-commit-city.svg" alt="" width="100%"/></a>
+      <br/><sub><a href="https://github.com/thiraphat-ps-dev/commit-city">repo</a> · <a href="https://github.com/marketplace/actions/commit-city-skyline">Marketplace</a> · <a href="https://medium.com/p/d461b429b7fd">city article</a> · <a href="https://medium.com/p/6e6ba3bf2670">stats article</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/thiraphat-ps-dev/lofi-room"><img src="assets/pixel/card-lofi-room.svg" alt="" width="100%"/></a>
+      <br/><sub><a href="https://github.com/thiraphat-ps-dev/lofi-room">repo</a> · <a href="https://thiraphat-ps-dev.github.io/lofi-room/">open the room</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/thiraphat-ps-dev/thira-sans"><img src="assets/pixel/card-thira-sans.svg" alt="" width="100%"/></a>
+      <br/><sub><a href="https://github.com/thiraphat-ps-dev/thira-sans">repo</a> · <a href="https://thiraphat-ps-dev.github.io/thira-sans/">proof</a> · <a href="https://www.npmjs.com/package/thira-sans">npm</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/thiraphat-ps-dev/thira-icons"><img src="assets/pixel/card-thira-icons.svg" alt="" width="100%"/></a>
+      <br/><sub><a href="https://github.com/thiraphat-ps-dev/thira-icons">repo</a> · <a href="https://thiraphat-ps-dev.github.io/thira-icons/">gallery</a> · <a href="https://www.npmjs.com/package/thira-icons">npm</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://thiraphat-ps-dev.github.io/"><img src="assets/pixel/card-portfolio.svg" alt="" width="100%"/></a>
+      <br/><sub><a href="https://thiraphat-ps-dev.github.io/">site</a> · <a href="https://github.com/thiraphat-ps-dev/thiraphat-ps-dev.github.io">source</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/thiraphat-ps-dev/touch-type"><img src="assets/pixel/card-touch-type.svg" alt="" width="100%"/></a>
+      <br/><sub><a href="https://github.com/thiraphat-ps-dev/touch-type">repo</a> · <a href="https://thiraphat-ps-dev.github.io/touch-type/">start typing</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/thiraphat-ps-dev/pulseboard"><img src="assets/pixel/card-pulseboard.svg" alt="" width="100%"/></a>
+      <br/><sub><a href="https://github.com/thiraphat-ps-dev/pulseboard">repo</a> · <a href="https://pulseboard.thira-web.workers.dev/s/thiraphat-ps-dev">live status</a></sub>
+    </td>
+  </tr>
+</table>
 
-## Writing
+<p><img src="assets/pixel/sign-tools.svg" alt="Tiny tools" width="100%"/></p>
+
+Small single-file things that run entirely in the browser.
+
+- [**session-timeline**](https://thiraphat-ps-dev.github.io/session-timeline/) · drop a Claude Code transcript and see where the session spent its time <sub>([source](https://github.com/thiraphat-ps-dev/session-timeline))</sub>
+- [**bundle-receipt**](https://thiraphat-ps-dev.github.io/bundle-receipt/) · paste a package.json, get a shop receipt priced by install size <sub>([source](https://github.com/thiraphat-ps-dev/bundle-receipt))</sub>
+- [**gql-inspector**](https://thiraphat-ps-dev.github.io/gql-inspector/) · split a GraphQL cURL into query and variables, then view, search and diff the JSON <sub>([source](https://github.com/thiraphat-ps-dev/gql-inspector))</sub>
+- [**type-trace**](https://thiraphat-ps-dev.github.io/type-trace/) · read a long TypeScript error as a tree, root cause first <sub>([source](https://github.com/thiraphat-ps-dev/type-trace))</sub>
+- [**cascade-court**](https://thiraphat-ps-dev.github.io/cascade-court/) · click an element and see which CSS rule wins each property, and why <sub>([source](https://github.com/thiraphat-ps-dev/cascade-court))</sub>
+- [**lockfile-diff**](https://thiraphat-ps-dev.github.io/lockfile-diff/) · see what two lockfiles added, removed, bumped or duplicated <sub>([source](https://github.com/thiraphat-ps-dev/lockfile-diff))</sub>
+- [**pixel-portrait**](https://thiraphat-ps-dev.github.io/pixel-portrait/) · turn a photo into a pixel-art avatar, without it leaving your device <sub>([source](https://github.com/thiraphat-ps-dev/pixel-portrait))</sub>
+- [**thira-games**](https://thiraphat-ps-dev.github.io/thira-games/) · the games from the ads, actually playable <sub>([source](https://github.com/thiraphat-ps-dev/thira-games))</sub>
+
+<p><img src="assets/pixel/sign-writing.svg" alt="Writing" width="100%"/></p>
 
 I write about frontend craft, team workflow and engineering mindset, in Thai and English.
 
@@ -51,13 +91,9 @@ I write about frontend craft, team workflow and engineering mindset, in Thai and
 
 [More on Medium →](https://medium.com/@thiraphat-ps-dev)
 
-## Toolbox
+<p><img src="assets/pixel/sign-toolbox.svg" alt="Toolbox" width="100%"/></p>
 
-**Frontend** · React · Next.js · TypeScript · JavaScript · Tailwind CSS · MUI · Storybook · Astro · Vitest · GraphQL<br/>
-**Backend & tools** · Node.js · Python · Django · Jest · Puppeteer · GitHub Actions · Figma<br/>
-**Day job** · leading frontend for membership and e-commerce platforms<br/>
-**Exploring** · AI agents and game development with TypeScript
+<p><img src="assets/pixel/toolbox.svg" alt="Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS, MUI, Storybook, Astro, Vitest, GraphQL. Backend and tools: Node.js, Python, Django, Jest, Puppeteer, GitHub Actions, Figma. Day job: leading frontend for membership and e-commerce platforms. Exploring: AI agents, game dev in TypeScript, pixel art." width="100%"/></p>
 
----
-
-<p align="center"><sub>Thanks for stopping by. Ask me about React, Next.js, TypeScript, design systems or clean code.</sub></p>
+<p align="center"><img src="assets/pixel/footer.svg" alt="Thanks for stopping by" width="100%"/></p>
+<p align="center"><sub>Ask me about React, Next.js, TypeScript, design systems or clean code. The pixel art on this page is drawn in code by <a href="scripts/pixel/build.mjs">a small script</a>.</sub></p>
