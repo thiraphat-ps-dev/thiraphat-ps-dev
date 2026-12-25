@@ -67,7 +67,7 @@
 
 <p><img src="assets/pixel/sign-tools.svg" alt="Tiny tools" width="100%"/></p>
 
-Small single-file things that run entirely in the browser.
+Small single-file things that run entirely in the browser. Every tool, game, song and article is in one searchable place: [**Thira Hub**](https://thiraphat-ps-dev.github.io/thira-hub/).
 
 - [**session-timeline**](https://thiraphat-ps-dev.github.io/session-timeline/) · drop a Claude Code transcript and see where the session spent its time <sub>([source](https://github.com/thiraphat-ps-dev/session-timeline))</sub>
 - [**bundle-receipt**](https://thiraphat-ps-dev.github.io/bundle-receipt/) · paste a package.json, get a shop receipt priced by install size <sub>([source](https://github.com/thiraphat-ps-dev/bundle-receipt))</sub>
