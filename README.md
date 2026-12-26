@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <a href="https://thiraphat-ps-dev.github.io/thira-hub/"><img src="assets/pixel/hub.svg" alt="Open Thira Hub: every game, tool, song, picture and article I make, in one place" width="100%"/></a>
+</p>
+
+<p align="center">
   I build scalable, accessible interfaces, plus the design systems and teams behind them.<br/>
   On the side I tinker with pixel art, games, trading bots and AI agents.
 </p>

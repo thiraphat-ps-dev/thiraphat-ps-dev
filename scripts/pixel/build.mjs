@@ -256,6 +256,73 @@ function button(label, icon) {
   return svg(W, H, body, label);
 }
 
+// ------------------------------------------------------------------ the way into Thira Hub
+
+/** A street of five lit shops, one per kind of thing on the hub, under one big sign. The whole piece is a link. */
+function hub() {
+  const W = 440;
+  const H = 92;
+  const ground = H - 9;
+  const parts = [sky(W, 0, H), stars(W, 50, 40, 19)];
+  const add = (s) => parts.push(s);
+
+  // ---- the sign and the button
+  add(text(16, 14, 'thira hub', P.panel, { scale: 4 }));
+  add(text(14, 12, 'thira hub', P.pink, { scale: 4 }));
+  add(text(14, 39, 'everything i make, in one place', '#ffffff'));
+  add(text(14, 49, 'free to play, use and listen to', P.lilac));
+  const label = 'open the hub';
+  const bw = textWidth(label) + 30;
+  add(rect(14, 60, bw, 17, '#8a5a2a'));
+  add(rect(14, 60, bw, 15, P.gold));
+  add(rect(14, 60, bw, 1, '#ffeec2'));
+  add(text(22, 65, label, P.black));
+  add(sprite(14 + bw - 15, 64, ['..#....', '..##...', '#####..', '######.', '#####..', '..##...', '..#....'], { '#': P.black }, { extra: ' class="go"' }));
+
+  // ---- the shops
+  add(rect(0, ground, W, H - ground, '#141a44'));
+  add(rect(0, ground, W, 1, '#2c2866'));
+  const shops = [
+    ['games', P.green, ['..#......#..', '...#....#...', '..########..', '.##.####.##.', '############', '#.########.#', '#.#......#.#', '...##..##...']],
+    ['tools', P.gold, ['..##..##....', '..##..##....', '..######....', '...####.....', '....##......', '....##......', '....##......', '....##......']],
+    ['songs', P.cyan, ['....#######.', '....#######.', '....#.....#.', '....#.....#.', '....#.....#.', '..###...###.', '.####..####.', '..##....##..']],
+    ['art', P.pink, ['############', '#..........#', '#.##....#..#', '#.##...###.#', '#.....#####.', '#..#.######.', '#.#########.', '############']],
+    ['articles', P.orange, ['.#########..', '.#.......#..', '.#.#####.#..', '.#.......#..', '.#.#####.#..', '.#.......#..', '.#.###...#..', '.#########..']],
+  ];
+  const sw = 46;
+  const x0 = W - 8 - shops.length * (sw + 2);
+  shops.forEach(([name, col, icon], i) => {
+    const x = x0 + i * (sw + 2);
+    const top = [26, 18, 23, 15, 21][i];
+    add(rect(x, top, sw, ground - top, '#1d1a4a'));
+    add(rect(x, top, sw, 2, '#3a3580'));
+    // sign board
+    add(rect(x + 2, top + 5, sw - 4, 11, P.black));
+    add(rect(x + 2, top + 15, sw - 4, 1, col));
+    add(text(x + sw / 2, top + 8, name, col, { align: 'middle' }));
+    // awning, in stripes
+    const ay = 45;
+    for (let k = 0; k < sw; k += 4) {
+      const c = (k / 4) % 2 ? '#ffffff' : col;
+      add(rect(x + k, ay, Math.min(4, sw - k), 5, c));
+      add(rect(x + k + 1, ay + 5, Math.min(2, sw - k - 1), 1, c));
+    }
+    // the lit window with what's inside, and a door
+    add(rect(x + 3, 53, 26, ground - 57, '#ffcf6a'));
+    add(rect(x + 3, 53, 26, 1, '#ffe7b0'));
+    add(sprite(x + 10, 61, icon, { '#': '#33296a' }));
+    add(rect(x + 2, ground - 4, 28, 2, '#3a3580'));
+    add(rect(x + 33, 56, 10, ground - 56, '#141235'));
+    add(rect(x + 34, 57, 8, 14, '#e0a84a', i % 2 ? ` class="fl f${i % 3}"` : ''));
+    add(rect(x + 40, 74, 1, 2, P.gold));
+    // light spilling onto the pavement
+    add(rect(x + 3, ground + 1, 26, 2, P.gold, ' opacity=".25"'));
+  });
+  const css = MOTION + `
+.go{animation:go 1.2s steps(2) infinite}@keyframes go{0%,100%{transform:translateX(0)}50%{transform:translateX(2px)}}`;
+  return svg(W, H, parts.join(''), 'Open Thira Hub: every game, tool, song, picture and article I make, in one place', css);
+}
+
 // ------------------------------------------------------------------ section signs
 
 function sign(label, icon) {
@@ -405,6 +472,7 @@ const TOOLBOX = [
 
 const files = {
   'hero.svg': hero(),
+  'hub.svg': hub(),
   'btn-portfolio.svg': button('portfolio', GLYPH.home),
   'btn-medium.svg': button('medium', GLYPH.pen),
   'btn-linkedin.svg': button('linkedin', GLYPH.link),
